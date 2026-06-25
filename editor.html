@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Editor de Cartões</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="components.js" defer></script>
+</head>
+
+<body>
+    <meu-header></meu-header>
+    <meu-menu></meu-menu>
+    <main>
+      <h1>Primeiro trabalho do 3º Semestre - Editor de Cartões</h1>
+        <div class="container">
+          <form id="formCartao">
+            <label for="texto">Texto:</label>
+            <input
+            type="text"
+            id="texto"
+            placeholder="Digite sua mensagem"
+            maxlength="50"
+            >
+            <label for="corTexto">Cor do texto:</label>
+            <input
+            type="color"
+            id="corTexto"
+            >
+            <label for="corFundo">Cor de fundo:</label>
+            <input
+            type="color"
+            id="corFundo"
+            >
+            <label for="tamanho">Tamanho da fonte:</label>
+            <input
+            type="range"
+            id="tamanho"
+            min="10"
+            max="50"
+            >
+            <label for="imagem">Imagem:</label>
+            <input
+            type="file"
+            id="imagem"
+            >
+            </form>
+            <div id="cartao">
+            <p id="textoCartao">
+            Insira seu texto
+            </p>
+            <img
+            id="imgCartao"
+            src=" "
+            alt="Imagem do Cartão"
+            >
+            </div>
+      </div>
+    </main>
+    <meu-footer></meu-footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

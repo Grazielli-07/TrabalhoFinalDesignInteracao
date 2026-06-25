@@ -1,0 +1,17 @@
+[
+    {
+        "pergunta": "Qual linguagem é usada para estilizar páginas web?",
+        "alternativas": ["HTML", "CSS", "Python"],
+        "correta": 1
+    },
+    {
+        "pergunta": "Qual linguagem deixa o site interativo?",
+        "alternativas": ["JavaScript", "C++", "Java"],
+        "correta": 0
+    },
+    {
+        "pergunta": "Qual linguagem é usada para estruturar páginas web?",
+        "alternativas": ["CSS", "HTML", "Java"],
+        "correta": 1
+    }
+]
